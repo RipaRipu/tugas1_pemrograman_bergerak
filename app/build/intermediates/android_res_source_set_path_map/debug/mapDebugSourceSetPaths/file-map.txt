@@ -1,0 +1,34 @@
+com.example.joycafe.app-startup-runtime-1.1.1-0 C:\Users\RDR\.gradle\caches\9.6.0\transforms\1952a551bbb7311e4bb396b2d957f8bc\transformed\startup-runtime-1.1.1\res
+com.example.joycafe.app-constraintlayout-2.1.4-1 C:\Users\RDR\.gradle\caches\9.6.0\transforms\264f4c42aca0d6fe6102d7ab4b0930de\transformed\constraintlayout-2.1.4\res
+com.example.joycafe.app-material-1.11.0-2 C:\Users\RDR\.gradle\caches\9.6.0\transforms\2c8b0bc0bd117ca3497292425432ef88\transformed\material-1.11.0\res
+com.example.joycafe.app-cardview-1.0.0-3 C:\Users\RDR\.gradle\caches\9.6.0\transforms\36724cbb19879f78273982bda31d91d9\transformed\cardview-1.0.0\res
+com.example.joycafe.app-core-ktx-1.9.0-4 C:\Users\RDR\.gradle\caches\9.6.0\transforms\3da436ef3ab38d9bed45057a111fe5e1\transformed\core-ktx-1.9.0\res
+com.example.joycafe.app-lifecycle-runtime-2.6.1-5 C:\Users\RDR\.gradle\caches\9.6.0\transforms\4de6b1565d06332e28dc564e25dc7e3f\transformed\lifecycle-runtime-2.6.1\res
+com.example.joycafe.app-appcompat-1.6.1-6 C:\Users\RDR\.gradle\caches\9.6.0\transforms\51963a0d3b625ab9665e9947379b762e\transformed\appcompat-1.6.1\res
+com.example.joycafe.app-lifecycle-livedata-2.6.1-7 C:\Users\RDR\.gradle\caches\9.6.0\transforms\64a55bd5fcff09e33007f326c9c4f526\transformed\lifecycle-livedata-2.6.1\res
+com.example.joycafe.app-emoji2-1.2.0-8 C:\Users\RDR\.gradle\caches\9.6.0\transforms\678b69d2aa4db0d03a4c32ce500287c5\transformed\emoji2-1.2.0\res
+com.example.joycafe.app-lifecycle-viewmodel-2.6.1-9 C:\Users\RDR\.gradle\caches\9.6.0\transforms\704f78273b08ed3e5fdc38a15daeff6e\transformed\lifecycle-viewmodel-2.6.1\res
+com.example.joycafe.app-appcompat-resources-1.6.1-10 C:\Users\RDR\.gradle\caches\9.6.0\transforms\76cd54592854ab19d7baed2daea452b2\transformed\appcompat-resources-1.6.1\res
+com.example.joycafe.app-core-runtime-2.2.0-11 C:\Users\RDR\.gradle\caches\9.6.0\transforms\96ca2f793740237c495fb90acef0767b\transformed\core-runtime-2.2.0\res
+com.example.joycafe.app-activity-1.8.0-12 C:\Users\RDR\.gradle\caches\9.6.0\transforms\a8d8479cc5f400b145dccaa1c1bc002f\transformed\activity-1.8.0\res
+com.example.joycafe.app-transition-1.2.0-13 C:\Users\RDR\.gradle\caches\9.6.0\transforms\b2790f3c027e2566b9929bf2adc34e47\transformed\transition-1.2.0\res
+com.example.joycafe.app-profileinstaller-1.3.0-14 C:\Users\RDR\.gradle\caches\9.6.0\transforms\b865ff684c918d5d6a163c0161c94c9a\transformed\profileinstaller-1.3.0\res
+com.example.joycafe.app-fragment-1.3.6-15 C:\Users\RDR\.gradle\caches\9.6.0\transforms\c2d1185a68a0869ec3dd1c47ac72f337\transformed\fragment-1.3.6\res
+com.example.joycafe.app-viewpager2-1.0.0-16 C:\Users\RDR\.gradle\caches\9.6.0\transforms\c4cd6ec92ef6a76ecfec81db69324052\transformed\viewpager2-1.0.0\res
+com.example.joycafe.app-core-1.9.0-17 C:\Users\RDR\.gradle\caches\9.6.0\transforms\c4decdc67fa7491de4e4e416b633d99a\transformed\core-1.9.0\res
+com.example.joycafe.app-emoji2-views-helper-1.2.0-18 C:\Users\RDR\.gradle\caches\9.6.0\transforms\d3c8b4a032212c358dee8f7813d4a710\transformed\emoji2-views-helper-1.2.0\res
+com.example.joycafe.app-savedstate-1.2.1-19 C:\Users\RDR\.gradle\caches\9.6.0\transforms\e0ff62220c18a7c60973c940da90f4e5\transformed\savedstate-1.2.1\res
+com.example.joycafe.app-lifecycle-viewmodel-savedstate-2.6.1-20 C:\Users\RDR\.gradle\caches\9.6.0\transforms\e24401a982cdb5ff2dfa7373b7b12d85\transformed\lifecycle-viewmodel-savedstate-2.6.1\res
+com.example.joycafe.app-recyclerview-1.1.0-21 C:\Users\RDR\.gradle\caches\9.6.0\transforms\f0071709c213d38be2659b782dfb6642\transformed\recyclerview-1.1.0\res
+com.example.joycafe.app-coordinatorlayout-1.1.0-22 C:\Users\RDR\.gradle\caches\9.6.0\transforms\f116b276f3e68529dc7cc17c900a419d\transformed\coordinatorlayout-1.1.0\res
+com.example.joycafe.app-lifecycle-livedata-core-2.6.1-23 C:\Users\RDR\.gradle\caches\9.6.0\transforms\f63727fdf5ac0bdfb9903268a6fdcd6c\transformed\lifecycle-livedata-core-2.6.1\res
+com.example.joycafe.app-lifecycle-process-2.6.1-24 C:\Users\RDR\.gradle\caches\9.6.0\transforms\fb14e3561516229817a0421e0da1772a\transformed\lifecycle-process-2.6.1\res
+com.example.joycafe.app-annotation-experimental-1.3.0-25 C:\Users\RDR\.gradle\caches\9.6.0\transforms\fe12879d39f0e23a5cb1993ccfc81cab\transformed\annotation-experimental-1.3.0\res
+com.example.joycafe.app-drawerlayout-1.1.1-26 C:\Users\RDR\.gradle\caches\9.6.0\transforms\ff08d2c3a0186e4ed26cff8eed6cf089\transformed\drawerlayout-1.1.1\res
+com.example.joycafe.app-pngs-27 C:\Users\RDR\Documents\02 KULIAH\RICHI\SMT 4\Pemrograman Bergerak\TUGAS 1\app\build\generated\res\pngs\debug
+com.example.joycafe.app-updated_navigation_xml-28 C:\Users\RDR\Documents\02 KULIAH\RICHI\SMT 4\Pemrograman Bergerak\TUGAS 1\app\build\generated\updated_navigation_xml\debug
+com.example.joycafe.app-packageDebugResources-29 C:\Users\RDR\Documents\02 KULIAH\RICHI\SMT 4\Pemrograman Bergerak\TUGAS 1\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.joycafe.app-packageDebugResources-30 C:\Users\RDR\Documents\02 KULIAH\RICHI\SMT 4\Pemrograman Bergerak\TUGAS 1\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.joycafe.app-debug-31 C:\Users\RDR\Documents\02 KULIAH\RICHI\SMT 4\Pemrograman Bergerak\TUGAS 1\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.joycafe.app-debug-32 C:\Users\RDR\Documents\02 KULIAH\RICHI\SMT 4\Pemrograman Bergerak\TUGAS 1\app\src\debug\res
+com.example.joycafe.app-main-33 C:\Users\RDR\Documents\02 KULIAH\RICHI\SMT 4\Pemrograman Bergerak\TUGAS 1\app\src\main\res

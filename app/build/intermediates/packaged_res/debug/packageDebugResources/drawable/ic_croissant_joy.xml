@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="84dp"
+    android:height="84dp"
+    android:viewportWidth="84"
+    android:viewportHeight="84">
+    <!-- Lingkaran latar Olive Lime -->
+    <path
+        android:fillColor="#CFD661"
+        android:pathData="M42,42m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+    <!-- Bentuk Croissant -->
+    <path
+        android:fillColor="#324E90"
+        android:pathData="M20,48c0,-10 10,-18 22,-18s22,8 22,18c0,4 -3,7 -7,7c-4,0 -6,-2 -15,-2s-11,2 -15,2C23,55 20,52 20,48z" />
+    <!-- Garis Lapisan Croissant -->
+    <path
+        android:strokeColor="#FBFDD8"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M34,32l-2,19 M42,30v21 M50,32l2,19" />
+</vector>

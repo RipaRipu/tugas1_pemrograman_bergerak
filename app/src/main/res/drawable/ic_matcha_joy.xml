@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="84dp"
+    android:height="84dp"
+    android:viewportWidth="84"
+    android:viewportHeight="84">
+    <!-- Lingkaran latar Cerulean Blue -->
+    <path
+        android:fillColor="#53A2C7"
+        android:pathData="M42,42m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+    <!-- Gelas Tinggi -->
+    <path
+        android:fillColor="#FBFDD8"
+        android:pathData="M29,28h26l-3,36H32L29,28z" />
+    <!-- Isi Matcha -->
+    <path
+        android:fillColor="#CFD661"
+        android:pathData="M31.5,38h21l-2,23H33.5L31.5,38z" />
+    <!-- Sedotan -->
+    <path
+        android:strokeColor="#324E90"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M46,16L41,44" />
+</vector>

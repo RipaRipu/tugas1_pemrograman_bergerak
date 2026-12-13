@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette dari palette2.png -->
+    <color name="palette_navy">#324E90</color>
+    <color name="palette_navy_dark">#233769</color>
+    <color name="palette_blue">#53A2C7</color>
+    <color name="palette_lime">#CFD661</color>
+    <color name="palette_cream">#FBFDD8</color>
+
+    <!-- Warna Tema Aplikasi -->
+    <color name="colorPrimary">@color/palette_navy</color>
+    <color name="colorPrimaryDark">@color/palette_navy_dark</color>
+    <color name="colorAccent">@color/palette_lime</color>
+
+    <!-- Warna Permukaan & Teks -->
+    <color name="bg_screen">#FAFBE8</color>
+    <color name="bg_card_cream">@color/palette_cream</color>
+    <color name="bg_card_white">#FFFFFF</color>
+    <color name="text_primary">#1E2433</color>
+    <color name="text_secondary">#4A5568</color>
+    <color name="white">#FFFFFF</color>
+</resources>
